@@ -3,6 +3,6 @@ public class Main{
         int a = 5;
         int b = 6;
         int result = a+b;
-        System.out.print("Add:"result);
+        System.out.print("Add:"+result);
     }
 }
