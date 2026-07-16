@@ -1,0 +1,17 @@
+package day7.classTask;
+
+public class SumOfOddArrays {
+    public static void main(String[] args){
+        int [] arr = {1,2,3,4,5};
+        int sum = 0;
+        for(int i = 1; i <= 5; i = i+2){
+            //if(i%2 != 0) {
+
+            sum = sum + i;
+            System.out.println(sum);
+            //}
+        }
+        System.out.println("Total sum: " +sum);
+
+    }
+}
